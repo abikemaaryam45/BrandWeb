@@ -1,0 +1,131 @@
+body{
+            font-family:Arial, sans-serif;
+            margin:0;
+            padding:0;
+            background-color:#fff;
+            color:black;
+        }
+        #logo{
+            width: 90%;
+            height: 90%;
+        }
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background-color:#fd2780 ;
+    color: #fff;
+}
+.hero img{
+    width: 120px;
+    margin-bottom:15px;
+}
+.work{
+    background-color:black ;
+    color:white;
+}
+
+header{
+    background-color:#fd2780;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:100%;
+    height:50px;
+    position:fixed;
+    top:0;
+    font-size:15px;
+}
+.bag{
+    font-size:15px ;
+}
+h1{
+    font-size:15px;
+    }
+nav a{
+    text-decoration:none;
+    font-weight:bold;
+    color:#ffffff;
+}
+nav a:hover{
+    background-color:#fab7cf;
+    color:#423e3e;
+    cursor:pointer;
+    text-decoration:underline;
+}
+section{
+    padding:10px 20px;
+    max-width:900px;
+    margin:auto;
+}
+h2{
+    border-bottom:3px solid #ffffff;
+    color:white;
+    display:inline-block;
+    margin-bottom:20px;
+}
+.highlight-box{
+    background: #fdec3d;
+    color: #252422;
+    padding: 15px;
+    border-radius:5px;
+    margin-bottom: 20px;
+}
+.services-list p{
+    margin-bottom:15px;
+}
+.pricing-section{
+    background-color:#fd2780;
+    color: white;
+    padding:50px 20px;
+}
+.pricing-boxes{
+ display:flex;
+ font-size:13px;
+    }
+.package{
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    width: 280px;
+    padding: 20px;
+    text-align:center;
+    border:2px solid #ffcc00;
+    }
+.package h3{
+    background-color:#0047ab ;
+    padding: 10px;
+    border-radius:5px ;
+}
+.package ul{
+    list-style:none;
+    padding:0;
+    text-align:left;
+    margin-top:10px;
+}
+.package ul li{
+    margin:6px 0;
+}
+.package .price{
+    font-size:1.5em ;
+    color: #ffcc00;
+    margin: 10px 0;
+}
+.contact{
+    text-align:center;
+    background-color:#fd2780 ;
+    color: #fff;
+    padding: 40px 20px;
+}
+.contact h2{
+background-color:#fdec3d ;
+    color: #111;
+}
+.contact p{
+    margin: 6px 0;
+}
+footer{
+   background: #000; 
+   color: #bbb;
+   text-align:center;
+   padding:10px;
+   font-size: 0.9em;
+}
